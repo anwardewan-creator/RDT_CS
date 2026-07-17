@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IELTS Academic Reading Mock Test</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f4f4f9; display: flex; flex-direction: column; height: 100vh; }
+        header { background-color: #002b5c; color: white; padding: 15px 20px; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: bold; font-style: italic; }
+        .logo span { color: #f2a900; }
+        .timer { font-size: 20px; font-weight: bold; background: #fff; color: #d00; padding: 5px 15px; border-radius: 5px; }
+        .main-container { display: flex; flex: 1; overflow: hidden; }
+        .pane { flex: 1; padding: 20px; overflow-y: auto; }
+        .left-pane { border-right: 2px solid #ccc; background: #fff; }
+        .right-pane { background: #fdfdfd; }
+        h1, h2, h3 { color: #333; }
+        .passage-content { line-height: 1.6; font-size: 15px; }
+        .question-block { background: #fff; padding: 15px; border: 1px solid #ddd; margin-bottom: 15px; border-radius: 5px; }
+        input[type="text"], select { padding: 5px; margin: 5px 0; width: 100%; max-width: 300px; }
+        button { background-color: #002b5c; color: white; border: none; padding: 10px 20px; cursor: pointer; font-size: 16px; border-radius: 5px; }
+        button:hover { background-color: #004080; }
+        .submit-btn { margin-top: 20px; width: 100%; background-color: #28a745; }
+        .submit-btn:hover { background-color: #218838; }
+        .tabs { display: flex; background: #ddd; }
+        .tab { flex: 1; text-align: center; padding: 10px; cursor: pointer; font-weight: bold; }
+        .tab.active { background: #fff; border-top: 3px solid #002b5c; }
+        .section { display: none; }
+        .section.active { display: block; }
+        #results-overlay { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); color: white; justify-content: center; align-items: center; z-index: 1000; flex-direction: column; }
+        .results-box { background: white; color: black; padding: 30px; border-radius: 10px; text-align: center; max-width: 400px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">expert<span>™</span> EDUCATION VISA</div>
+        <div>IELTS Academic Reading Test 7</div>
+        <div class="timer" id="timerDisplay">60:00</div>
+    </header>
+
+    <div class="tabs">
+        <div class="tab active" onclick="showSection(1)">Passage 1</div>
+        <div class="tab" onclick="showSection(2)">Passage 2</div>
+        <div class="tab" onclick="showSection(3)">Passage 3</div>
+    </div>
+
+    <div class="main-container">
+        <div class="section active" id="section1" style="display: flex; width: 100%;">
+            <div class="pane left-pane">
+                <h2>The Power of Light</h2>
+                <div class="passage-content">
+                    <p>Light reveals the world to us. It sets our biological clocks. It triggers in our brains the sensations of colour. Light feeds us, supplying the energy for plants to grow. It inspires us with special effects like rainbows and sunsets. Light gives us life-changing tools, from incandescent bulbs to lasers and fiber optics.</p>
+                    <p>There has been light from the beginning. There will be light, feebly, at the end. In all its forms, visible and invisible, it saturates the universe. Light is more than a little bit inscrutable. Modern physics has sliced the stuff of nature into ever smaller and more exotic constituents, but light won't reduce. Light is light- pure, but not simple. No one is quite sure how to describe it. A wave? A particle? Yes, the scientists say. Both.</p>
+                    <p>It is a measure of light's importance in our daily lives that we hardly pay any attention to it. Light is almost like air. It's a given. A human would no more linger over the concept of light than a fish would ponder the notion of water. There are exceptions, certain moments of sudden appreciation when a particular manifestation of light, a transitory glory; appears: a rainbow, a sunset, a flash of lightning in a dark sky, the shimmering surface of the sea at twilight, the dappled light in a forest, the little red dot from a professor's laser pointer. The flicker of a candle, flooding a room with romance. The torch searching for the circuit breakers after a power cut.</p>
+                    <p>Usually, though, we don't see light, we merely see with it. You can't appreciate the beauty of a rose if you ponder that the colour red is just the brain's interpretation of a specific wavelength of light with crests that are roughly 700 nanometres apart. A theatrical lighting director told me that she's doing her job best when no one notices the lights at all. Her goal is to create an atmosphere, a mood - not to show off the fancy new filters that create colours of startling intensity.</p>
+                    <p>Light is now used for everything from laser eye surgery to telephone technology. It could even become the main power source for long-distance space travel. The spaceship would have an ultrathin sail to catch the 'wind' of light beamed from an Earth-based laser. In theory, such a craft could accelerate to a sizeable fraction of the speed of light, without carrying fuel.</p>
+                    <p>What we call light is really the same thing in a different set of wavelengths as the radiation that we call radio waves or gamma rays or x-rays. But visible light is unlike any other fundamental element of the universe: it directly, regularly and dramatically interacts with our senses. Light offers high resolution information across great distances. So much of vital importance is communicated by visible light that almost everything from a fly to an octopus has a way to capture it-an eye, eyes, or something similar.</p>
+                    <p>It's worth noting that our eyes are designed to detect the kind of light that is radiated in abundance by the particular star that gives life to our planet: the sun. Visible light is powerful stuff, moving at relatively short wavelengths, which makes it biologically convenient. To see long, stretched-out radio waves, we'd have to have huge eyes like satellite dishes. Not worth the trouble! Nor would it makes sense for our eyes to detect infrared light (though some deep-sea shrimp near hot springs do see this way). We'd be constantly distracted because in these wavelengths any heat-emitting object glows. That would include almost everything around us.</p>
+                    <p>There is also darkness in the daytime: shadows. There are many kinds of shadows, more than I realized until I consulted astronomer and shadow expert David Lynch in Topanga Canyon, up the coast from Santa Monica, California. Lynch points out that a shadow is filled with light reflected from the sky, otherwise it would be completely black. Black is the way shadows on the moon looked to the Apollo astronauts because the moon has no atmosphere and thus no sky to bounce light into the unlit crannies of the lunar surface.</p>
+                    <p>Lynch is a man who, when he looks at a rainbow, spots details that elude most of us. He knows, for example, that all rainbows come in pairs, and he always looks for the second rainbow: a faint, parallel rainbow, with the colours in reverse order. The intervening region is darker. That area has a name, wouldn't you know: Alexander's dark band. As I took in the spectacular view across the canyon, Lynch explained something else: 'the reason those mountains over there look a little blue,' he said, indicating the range that obscures the Pacific, "is because there's sky between here and those mountains. It's called airlight.'</p>
+                    <p>There have been recent headlines about scientists finding ways to make light go faster than the speed of light. This is what science fiction writers and certain overly imaginative folks have dreamed of for decades. If you could make a spaceship that wasn't bound by Einstein's speed limit, they fantasized, you could zip around the universe far more easily. Lijun Wang, a research scientist at Princeton, managed to create a pulse of light that went faster than the supposed speed limit. 'We created an artificial medium of cesium gas in which the speed of a pulse of light exceeds the speed of light in a vacuum,' he said, 'but this is not at odds with Einstein.'</p>
+                </div>
+            </div>
+            <div class="pane right-pane">
+                <div class="question-block">
+                    <h3>Questions 1-5 (Matching Causes & Effects)</h3>
+                    <p>Match each Cause 1-5 in List A, with its Effect A-H in List B.</p>
+                    <label>1. Much of the time, visible light is all around us.</label><input type="text" id="q1" placeholder="A-H"><br>
+                    <label>2. Light can sometimes appear in an interesting way.</label><input type="text" id="q2" placeholder="A-H"><br>
+                    <label>3. Visible light carries a lot of essential information.</label><input type="text" id="q3" placeholder="A-H"><br>
+                    <label>4. Without an atmosphere, light is not reflected onto solid surfaces.</label><input type="text" id="q4" placeholder="A-H"><br>
+                    <label>5. Only light can exceed 186,282 miles per second.</label><input type="text" id="q5" placeholder="A-H"><br>
+                </div>
+                <div class="question-block">
+                    <h3>Questions 6-10 (YES / NO / NOT GIVEN)</h3>
+                    <label>6. It is difficult to find a single word to say exactly what light is.</label>
+                    <select id="q6"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                    <label>7. Thinking about the physics of light can make an object seem even more beautiful.</label>
+                    <select id="q7"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                    <label>8. Light from the sun makes it possible for life to exist on other planets.</label>
+                    <select id="q8"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                    <label>9. It is more practical for humans to detect visible light rather than radio waves.</label>
+                    <select id="q9"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                    <label>10. David Lynch sometimes notices things that other people don't.</label>
+                    <select id="q10"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                </div>
+                <div class="question-block">
+                    <h3>Questions 11-13 (Short Answer)</h3>
+                    <p>Answer using NO MORE THAN THREE WORDS.</p>
+                    <label>11. What appearance can the land have when seen from a distance?</label><input type="text" id="q11"><br>
+                    <label>12. In what some people imagined travelling?</label><input type="text" id="q12"><br>
+                    <label>13. In what substance did light go faster than previously thought possible?</label><input type="text" id="q13"><br>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="section2" style="display: none; width: 100%;">
+            <div class="pane left-pane">
+                <h2>Book-Carrying Behaviour</h2>
+                <div class="passage-content">
+                    <p>Psychologists have long observed that women and men perform certain physical actions in different ways. One such action is the carrying of books. Howard and White (1966) maintain that there is a 'masculine' style and a 'feminine' style of book carrying and that one's sex determines which of these styles one will use. In observations of over 3600 university students in North and South America, Howard and White recorded five styles of book carrying, categorized into Type I and Type II.</p>
+                    <p>Howard and White's findings were that men and women differ markedly in the way they carry books. They reported that some 82 per cent of females use Type I methods while 16 per cent use Type II. For men, Type II methods were used by 96 per cent whereas only 3 per cent used the 'feminine' style.</p>
+                    <p>A smaller study in the UK by Haldern and Matthews (1969) confirmed the distinction in book carrying styles, and went on to explain this difference in terms of male and female body shape and strength. The researchers claimed morpho anatomical features, such as hip and shoulder width, as well as the strength of the fingers and hands, were the main determinants of carrying styles for males and females.</p>
+                    <p>Subsequent research into the relationship of age to carrying behaviour (Namimistu & Matthews 1971) found that there was little or no difference between the sexes among kindergarten children, and that a large majority of children of either sex carried books in the manner of Type II. Wilson (1972) found that by primary school, differences began to emerge... Children in the 14-16 age groups were found to display the greatest difference in book carrying behaviour, with some 91 per cent of girls using Type I methods (Agfitz 1972a).</p>
+                    <p>In his review of the research done up to that time, Wilson (1976) stressed that in all the studies into developmental aspects of the behaviour, male carrying behaviour remained broadly consistent throughout the age groups. Studies of older adult age groups showed a decreasing, yet enduring, gap in styles as people aged. With increasing age, increasing numbers of women were shown to abandon Type I in favor of Type II (Agfitz 1972b).</p>
+                    <p>Looking at other possible explanations for these differences, Agfitz (1973) offered the notion of social pressure on children to confirm to behaviours 'typical' of their sex...</p>
+                    <p>In the early 1990s, this notion of book-carrying behaviour as gender-specific came under review. Vilberberg and Zhou (1991), observing some 3750 university students and adult public-library users in Holland and Belgium, found that while 92 per cent of males exhibited Type I behaviour, only 52 per cent of females used Type I methods. Some 47 per cent carried books in the manner of Type II.</p>
+                </div>
+            </div>
+            <div class="pane right-pane">
+                <div class="question-block">
+                    <h3>Questions 14-17 (Matching Styles)</h3>
+                    <p>Based on the images (Styles A-E or O for Other), assign the correct letter. <em>(Refer to your original test paper images)</em></p>
+                    <label>14. Image 14 Style:</label><input type="text" id="q14" placeholder="A, B, C, D, E, or O"><br>
+                    <label>15. Image 15 Style:</label><input type="text" id="q15" placeholder="A, B, C, D, E, or O"><br>
+                    <label>16. Image 16 Style:</label><input type="text" id="q16" placeholder="A, B, C, D, E, or O"><br>
+                    <label>17. Image 17 Style:</label><input type="text" id="q17" placeholder="A, B, C, D, E, or O"><br>
+                </div>
+                <div class="question-block">
+                    <h3>Questions 18-24 (Matching Researchers)</h3>
+                    <p>Write their NAMES AND PUBLICATION YEARS.</p>
+                    <label>18. The influence on children to fit into socially accepted roles...</label><input type="text" id="q18"><br>
+                    <label>19. Young teenage girls were most likely to use Type I methods.</label><input type="text" id="q19"><br>
+                    <label>20. 'Feminine' and 'masculine' styles accounted by anatomical differences.</label><input type="text" id="q20"><br>
+                    <label>21. No consistent male-female difference in early childhood.</label><input type="text" id="q21"><br>
+                    <label>22. Males of all ages appear to be consistent in carrying behaviour.</label><input type="text" id="q22"><br>
+                    <label>23. Close to half of women carry in such a way that books cover no front part.</label><input type="text" id="q23"><br>
+                    <label>24. Older women are less likely than younger women to display Type I.</label><input type="text" id="q24"><br>
+                </div>
+                <div class="question-block">
+                    <h3>Questions 25-28 (YES / NO / NOT GIVEN)</h3>
+                    <label>25. Researchers in the 1990s suggested social better explain differences...</label>
+                    <select id="q25"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                    <label>26. In Vilberberg and Zhou (1991), majority of women using Type II used style 'E'.</label>
+                    <select id="q26"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                    <label>27. Vilberberg and Zhou (1991) weaken Howard and White (1966).</label>
+                    <select id="q27"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                    <label>28. Chadamitsky (1993) suggested future research be directed at why both vary.</label>
+                    <select id="q28"><option value="">--Select--</option><option value="YES">YES</option><option value="NO">NO</option><option value="NOT GIVEN">NOT GIVEN</option></select><br>
+                </div>
+            </div>
+        </div>
+
+        <div class="section" id="section3" style="display: none; width: 100%;">
+            <div class="pane left-pane">
+                <h2>THE ENDANGERED NEW ZEALAND KIWI</h2>
+                <div class="passage-content">
+                    <p><strong>Paragraph A:</strong> The kiwi is synonymous with New Zealand, so much so that Australians endearingly refer to New Zealanders as 'kiwis'- people from the Land of the Kiwi. This unique bird, recognizable by its short squat body and elongated beak, is under threat. Its small, clawlike wings render the kiwi flightless; it must of necessity live on the ground. The kiwi is thus easy prey to marauding enemies such as humans and mammals.</p>
+                    <p><strong>Paragraph B:</strong> When the great land mass of the south split 75 million years ago, the kiwi and many other ground living bird species became separated from predatory mammals within what was later to become known as New Zealand. The birds were able to multiply and flourish because there were very few mammals landlocked within the islands. Kiwis have evolved certain mammalian characteristics overtime, living on the ground and free as they were from attack by mammals.</p>
+                    <p><strong>Paragraph C:</strong> However, when the Polynesians arrived about 1000 years ago bringing with them dogs and rats, the kiwi population and other vulnerable bird species soon suffered a severe reduction in numbers. The coming of the Europeans in the eighteenth century brought even more determined predators, including the cat and, especially, the stoat-a kind of weasel introduced to control rabbits. The stoat is a very vicious and efficient killer of kiwis.</p>
+                    <p><strong>Paragraph D:</strong> There are six types of kiwi, and all six are threatened. Two are 'critically endangered' because they have populations of less than 250 mature birds. Two are 'endangered' meaning that it is estimated that within three generations their numbers will have declined by 50%. The other two are designated 'vulnerable' - one because its habitat is shrinking, the other because it is potentially under threat from stoats and other mammals.</p>
+                    <p><strong>Paragraph E:</strong> 100 years ago, there were more than 5 million North Island Brown Kiwis. Today, there are probably around 30,000, and the population is decreasing at the rate of 6% a year. Only the Little Spotted Kiwi is increasing because of successful attempts to transfer the creature to predator-free offshore islands. There are further reasons for hope. Trapping predators and rearing baby chicks for later release into the wild can have a dramatic effect on kiwi numbers; but it will be necessary to do so on a large scale.</p>
+                    <p><strong>Paragraph F:</strong> It would be tragic if New Zealand were to lose its national symbol, the kiwi. Surely the strangest bird in existence, unable to fly, it sniffs out its food with a remarkably strong sense of smell. Its legs are powerful and muscular, for the kiwi is a burrower living in dens -some species even preferring tunnels, yet another similarity it shares with some mammals. But it cannot share its habitat with them without eventually losing the battle for survival.</p>
+                </div>
+            </div>
+            <div class="pane right-pane">
+                <div class="question-block">
+                    <h3>Questions 29-32 (Paragraph Headings)</h3>
+                    <label>29. Paragraph B Heading (i-viii):</label><input type="text" id="q29" placeholder="Roman numeral"><br>
+                    <label>30. Paragraph C Heading (i-viii):</label><input type="text" id="q30" placeholder="Roman numeral"><br>
+                    <label>31. Paragraph E Heading (i-viii):</label><input type="text" id="q31" placeholder="Roman numeral"><br>
+                    <label>32. Paragraph F Heading (i-viii):</label><input type="text" id="q32" placeholder="Roman numeral"><br>
+                </div>
+                <div class="question-block">
+                    <h3>Questions 33-35 (Matching Information to Paragraphs A-F)</h3>
+                    <label>33. Examples of kiwi types:</label><input type="text" id="q33" placeholder="A-F"><br>
+                    <label>34. The reason for the mammal-like behaviour of kiwis:</label><input type="text" id="q34" placeholder="A-F"><br>
+                    <label>35. A method of stopping kiwi predators:</label><input type="text" id="q35" placeholder="A-F"><br>
+                </div>
+                <div class="question-block">
+                    <h3>Questions 36-40 (Summary Completion)</h3>
+                    <p>Choose the best word/number/phrase from the box provided in the test.</p>
+                    <label>36. flourished on the islands free from predatory mammals and from...</label><input type="text" id="q36"><br>
+                    <label>37. ...was a disaster for all _________ birds...</label><input type="text" id="q37"><br>
+                    <label>38. But it was the introduction of the _________ that caused...</label><input type="text" id="q38"><br>
+                    <label>39. The kiwi, with its short squat body, long _________ and...</label><input type="text" id="q39"><br>
+                    <label>40. ...mammals within the kiwi's _________ .</label><input type="text" id="q40"><br>
+                </div>
+                <button class="submit-btn" onclick="submitTest()">Submit Test</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="results-overlay">
+        <div class="results-box">
+            <h2>Test Completed</h2>
+            <p style="font-size: 24px;">Your Score: <strong id="rawScore">0</strong> / 40</p>
+            <p style="font-size: 24px;">Estimated Band Score: <strong id="bandScore">0.0</strong></p>
+            <p style="margin-top: 20px; font-size: 14px; color: #555;">(The screen has been locked as time is up or the test was submitted).</p>
+        </div>
+    </div>
+
+    <script>
+        // 1. Navigation Logic
+        function showSection(num) {
+            document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+            document.querySelectorAll('.tab').forEach(tab => tab.classList.remove('active'));
+            
+            document.getElementById('section' + num).classList.add('active');
+            document.querySelectorAll('.tab')[num - 1].classList.add('active');
+            document.getElementById('section' + num).style.display = 'flex';
+        }
+
+        // 2. Timer Logic (60 Minutes)
+        let timeRemaining = 3600; // 60 minutes in seconds
+        const timerDisplay = document.getElementById('timerDisplay');
+        let timerInterval;
+
+        function updateTimer() {
+            let minutes = Math.floor(timeRemaining / 60);
+            let seconds = timeRemaining % 60;
+            if (minutes < 10) minutes = '0' + minutes;
+            if (seconds < 10) seconds = '0' + seconds;
+            timerDisplay.textContent = minutes + ':' + seconds;
+
+            if (timeRemaining <= 0) {
+                clearInterval(timerInterval);
+                submitTest();
+            } else {
+                timeRemaining--;
+            }
+        }
+        timerInterval = setInterval(updateTimer, 1000);
+
+        // 3. Scoring & Evaluation Logic
+        const answerKey = {
+            q1: "F", q2: "H", q3: "A", q4: "D", q5: "E", 
+            q6: "YES", q7: "NO", q8: "NOT GIVEN", q9: "YES", q10: "YES",
+            q11: ["a little blue"], 
+            q12: ["a spaceship"], 
+            q13: ["cesium gas", "cesium"], 
+            q14: "E", q15: "O", q16: "B", q17: "A",
+            q18: ["agfitz(1973)", "agfitz (1973)", "agfitz 1973"], 
+            q19: ["agfitz(1972a)", "agfitz (1972a)", "agfitz 1972a"], 
+            q20: ["haldern &/and mathews(1969)", "haldern and mathews (1969)", "haldern & mathews(1969)"], 
+            q21: ["namimistu &/and matthews(1971)", "namimistu and matthews (1971)", "namimistu & matthews(1971)"], 
+            q22: ["wilson(1976)", "wilson (1976)", "wilson 1976"], 
+            q23: ["vilberberg &/and zhou(1991)", "vilberberg and zhou (1991)", "vilberberg & zhou(1991)"], 
+            q24: ["agfitz(1972b)", "agfitz (1972b)", "agfitz 1972b"],
+            q25: "NOT GIVEN", q26: "YES", q27: "YES", q28: "NO",
+            q29: "IV", q30: "VIII", q31: "II", q32: "I",
+            q33: "E", q34: "B", q35: "E",
+            q36: "humans", q37: "flightless", q38: "stoat", q39: "beak", q40: "habitat"
+        };
+
+        function calculateBand(score) {
+            if (score >= 39) return "9.0";
+            if (score >= 37) return "8.5";
+            if (score >= 35) return "8.0";
+            if (score >= 33) return "7.5";
+            if (score >= 30) return "7.0";
+            if (score >= 27) return "6.5";
+            if (score >= 23) return "6.0";
+            if (score >= 19) return "5.5";
+            if (score >= 15) return "5.0";
+            if (score >= 13) return "4.5";
+            if (score >= 10) return "4.0";
+            if (score >= 8) return "3.5";
+            if (score >= 6) return "3.0";
+            if (score >= 4) return "2.5";
+            return "0.0 - 2.0";
+        }
+
+        function submitTest() {
+            clearInterval(timerInterval);
+            let score = 0;
+
+            for (let i = 1; i <= 40; i++) {
+                let inputElement = document.getElementById('q' + i);
+                if (inputElement) {
+                    let userAnswer = inputElement.value.trim().toLowerCase();
+                    let correctAnswers = answerKey['q' + i];
+
+                    let isCorrect = false;
+                    if (Array.isArray(correctAnswers)) {
+                        // Check against multiple acceptable formats for fill-in-the-blanks
+                        if (correctAnswers.some(ans => ans.toLowerCase() === userAnswer)) {
+                            isCorrect = true;
+                        }
+                    } else {
+                        // Strict check for single string answers (Letters, YES/NO)
+                        if (correctAnswers.toLowerCase() === userAnswer) {
+                            isCorrect = true;
+                        }
+                    }
+                    
+                    if (isCorrect) {
+                        score++;
+                    }
+                    
+                    // Lock inputs
+                    inputElement.disabled = true;
+                }
+            }
+
+            // Display Results
+            document.getElementById('rawScore').textContent = score;
+            document.getElementById('bandScore').textContent = calculateBand(score);
+            document.getElementById('results-overlay').style.display = 'flex';
+        }
+    </script>
+</body>
+</html>
